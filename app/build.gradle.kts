@@ -18,7 +18,11 @@ val mmrlBaseApplicationId = "com.dergoogler.mmrl"
 val appVersion = commitCount + 31320
 
 android {
-    compileSdk = COMPILE_SDK
+    compileSdk {
+        version = release(COMPILE_SDK) {
+            minorApiLevel = 2
+        }
+    }
     namespace = mmrlBaseApplicationId
 
     defaultConfig {
