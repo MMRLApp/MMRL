@@ -30,7 +30,7 @@
     <!-- Advanced Menu -->
     <string name="menu_pin_installed">تثبيت الدبوس</string>
     <string name="menu_pin_updatable">تحديث الدبوس</string>
-    <string name="menu_show_icon">عرض الأيقونة</string>
+    <string name="menu_show_icon">إظهار الأيقونة</string>
     <string name="menu_show_license">عرض الترخيص</string>
     <string name="menu_show_cover">عرض الغلاف</string>
     <string name="menu_show_verified">عرض التحقق</string>
@@ -88,7 +88,7 @@
     <string name="settings_resources">الموارد</string>
     <string name="settings_resources_desc">المستندات، المستودعات المدعومة وأي شيء آخر</string>
     <string name="settings_security">الأمان</string>
-    <string name="settings_security_desc">أشياء تتعلق بأمان التطبيق</string>
+    <string name="settings_security_desc">أمور متعلقة بأمان التطبيق</string>
     <string name="settings_appearance">المظهر</string>
     <string name="settings_appearance_desc">تغيير التطبيق وفقًا لاحتياجاتك</string>
     <string name="settings_other">أخرى</string>
@@ -98,10 +98,10 @@
     <string name="settings_changelog">سجل التغييرات</string>
     <string name="settings_changelo_desc">جميع التغييرات الحالية داخل MMRL</string>
     <!-- Root Item -->
-    <string name="settings_root_access">تصريح الروت: %s</string>
-    <string name="settings_root_provider">المزود: %s</string>
-    <string name="settings_root_granted">ممنوح</string>
-    <string name="settings_root_not_available">غير متوفر</string>
+    <string name="settings_root_access">صلاحيات الروت: %s</string>
+    <string name="settings_root_provider">المزوّد: %s</string>
+    <string name="settings_root_granted">ممنوحة</string>
+    <string name="settings_root_not_available">غير متاح</string>
     <string name="settings_root_none">لا شيء</string>
     <!-- Non Root Item -->
     <string name="settings_non_root_desc">الوظائف محدودة</string>
@@ -208,7 +208,7 @@
     <string name="module_reinstall">إعادة تثبيت</string>
     <string name="settings_open_notification_settings">فتح إعدادات الاشعارات</string>
     <string name="settings_check_app_updates">تحقق من تحديثات التطبيق</string>
-    <string name="settings_hide_fingerprint">إخفاء معرف الجهاز (بصمة الجهاز)</string>
+    <string name="settings_hide_fingerprint">إخفاء بصمة الجهاز في الرئيسية</string>
     <string name="settings_hide_fingerprint_desc">لا يختلف الأمر ما إذا كانت حقيقية أو مزيفة</string>
     <string name="settings_developer_mode">وضع المطور</string>
     <string name="settings_include_preleases">تضمين الإصدارات المُسْبَّقَة</string>
@@ -240,7 +240,7 @@
     <string name="open_source">مفتوح المصدر</string>
     <string name="kernel">Kernel</string>
     <string name="manager_version">اصدار MMRL</string>
-    <string name="fingerprint">معرف الجهاز (بصمة الجهاز)</string>
+    <string name="fingerprint">بصمة الجهاز</string>
     <string name="hidden">مخفي</string>
     <string name="pre_release">إصدار مُسبق</string>
     <string name="unsafe_url_redirecting">رابط غير آمن: %1$s . يتم التحويل</string>
@@ -274,7 +274,7 @@
     <string name="settings_developer_desc">ادوات تصحيح الأخطاء للمطورين</string>
     <string name="settings_webui_remote_url">رابط واجهة الويب</string>
     <string name="settings_webui_remote_url_desc">لتسهيل تصحيح الأخطاء قم بتوفير رابط محلي مثل http://localhost. ألقي نظرة على الإشعار أعلاه.</string>
-    <string name="learn_more">معرفة المزيد</string>
+    <string name="learn_more">اعرف المزيد</string>
     <string name="working_mode_sukisu_title">SukiSU Ultra</string>
     <string name="says">%1$s يقول</string>
     <string name="title_or_icon_not_found">لم يتم العثور على العنوان أو الأيقونة</string>
@@ -295,7 +295,7 @@
     <string name="view_module_low_root_version_desc">يبدو أن لديك إصدارًا قديمًا جدًا من موفر الجذر. تحقق مما إذا كانت هناك أي تحديثات لموفر الجذر الخاص بك.</string>
     <string name="view_module_unsupported_arch_desc">يبدو أن جهازك لا يدعم البنية المطلوبة التي أعلن عنها المطور.</string>
     <string name="view_module_unsupported_device_desc">يبدو أن جهازك غير مدعوم من قبل هذه الوحدة أو تم استبعاده.</string>
-    <string name="settings_root_version">أصدار: %s</string>
+    <string name="settings_root_version">الإصدار: %s</string>
     <string name="settings_modules_desc">تغيير سلوك المعالجات للوحدات أو المزيد حول الوحدات</string>
     <string name="settings_webui_remote_url_alert_desc">ستستخدم WebUI الآن عنوانك المُقدم باستمرار لجميع الوحدات، وتتجاوز أخطاء SSL، وتعطل الوصول إلى /data/adb/modules/{ID}/webroot. لاحظ أنه يلزم وجود خادم ويب محلي موقع ذاتيًا لاستخدام هذه الميزة، وهي مخصصة لأغراض تصحيح الأخطاء فقط، وليست مخصصة للاستخدام اليومي، ويتم استخدامها على مسؤوليتك الخاصة.</string>
     <string name="menu_pin_action">تثبيت الأجراء</string>
@@ -303,7 +303,7 @@
     <string name="menu_show_stars">أظهار النجوم</string>
     <string name="menu_show_category">عرض الفئة</string>
     <string name="menu_export_modules_as_text">تصدير الوحدات كنص</string>
-    <string name="home_storage_usage">المساحة المستخدمة</string>
+    <string name="home_storage_usage">استخدام التخزين</string>
     <string name="home_root_provider_version_name">اسم ضض</string>
     <string name="home_root_provider_se_linux_context">سياق SELinux</string>
     <string name="bulk_add_as_bulk">أضافة كمجموعة</string>

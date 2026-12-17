@@ -2,7 +2,7 @@
 <resources>
     <string name="confirm">تأكيد</string>
     <string name="cancel">إلغاء</string>
-    <string name="learn_more">معرفة المزيد</string>
+    <string name="learn_more">اعرف المزيد</string>
     <string name="loading">جاري التحميل…</string>
     <string name="unknown_error">خطأ غير معروف</string>
     <string name="search_placeholder">البحث…</string>
