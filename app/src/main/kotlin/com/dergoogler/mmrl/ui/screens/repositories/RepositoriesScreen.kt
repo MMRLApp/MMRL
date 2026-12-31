@@ -100,7 +100,7 @@ fun RepositoriesScreen() =
         if (failure) {
             FailureDialog(
                 name = repoUrl,
-                message = message,
+                message = message.ifBlank { stringResource(id = R.string.unknown_error) },
                 onClose = {
                     failure = false
                     message = ""
@@ -116,7 +116,7 @@ fun RepositoriesScreen() =
                     repoUrl = it
                     viewModel.insert(it) { e ->
                         failure = true
-                        message = e.stackTraceToString()
+                        message = e.localizedMessage.orEmpty()
                     }
                 },
             )
@@ -253,9 +253,11 @@ private fun AddDialog(
     onAdd: (String) -> Unit,
 ) {
     var domain by remember { mutableStateOf("") }
+    val scheme = remember { Regex("^https?://", RegexOption.IGNORE_CASE) }
+    val hostAndPath = domain.trim().replaceFirst(scheme, "").trim('/')
 
     val onDone: () -> Unit = {
-        onAdd("https://$domain/")
+        onAdd("https://$hostAndPath/")
         onClose()
     }
 
@@ -265,7 +267,7 @@ private fun AddDialog(
         confirmButton = {
             TextButton(
                 onClick = onDone,
-                enabled = domain.isNotBlank(),
+                enabled = hostAndPath.isNotBlank(),
             ) {
                 Text(text = stringResource(id = R.string.repo_add_dialog_add))
             }
@@ -283,7 +285,7 @@ private fun AddDialog(
             textStyle = MaterialTheme.typography.bodyLarge,
             value = domain,
             onValueChange = { domain = it },
-            prefix = { Text(text = "https://") },
+            prefix = { if (!scheme.containsMatchIn(domain.trimStart())) Text(text = "https://") },
             singleLine = false,
             keyboardOptions =
                 KeyboardOptions(
@@ -292,7 +294,7 @@ private fun AddDialog(
                 ),
             keyboardActions =
                 KeyboardActions {
-                    if (domain.isNotBlank()) onDone()
+                    if (hostAndPath.isNotBlank()) onDone()
                 },
             shape = RoundedCornerShape(15.dp),
         )
