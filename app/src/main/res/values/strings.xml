@@ -476,4 +476,5 @@
     <string name="settings_cause_module_install_fail_desc">Causes a module installation fail</string>
     <string name="settings_cause_module_action_fail">Cause Action Script Fail</string>
     <string name="settings_cause_module_action_fail_desc">Causes a module action script fail</string>
+    <string name="repo_update_service_summary_fallback">%1$d updated, %2$d failed</string>
 </resources>

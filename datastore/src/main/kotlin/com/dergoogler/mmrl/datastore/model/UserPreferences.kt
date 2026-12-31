@@ -39,7 +39,6 @@ data class UserPreferences(
     @ProtoNumber(11) val confirmReboot: Boolean = true,
     @ProtoNumber(12) val terminalTextWrap: Boolean = false,
     @ProtoNumber(13) val datePattern: String = "d MMMM yyyy",
-    @Deprecated("Replaced by RepositoryService.isActive")
     @ProtoNumber(14) val autoUpdateRepos: Boolean = false,
     @ProtoNumber(15) val autoUpdateReposInterval: Long = 6,
     @Deprecated("Replaced by ModuleService.isActive")
