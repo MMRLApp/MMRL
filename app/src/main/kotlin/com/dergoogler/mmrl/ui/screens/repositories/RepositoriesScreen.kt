@@ -16,9 +16,6 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.TextButton
-import dev.mmrlx.compose.ui.PullToRefreshBox
-import dev.mmrlx.compose.ui.PullToRefreshDefaults.Indicator
-import dev.mmrlx.compose.ui.rememberPullToRefreshState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -62,9 +59,12 @@ import com.dergoogler.mmrl.viewmodel.RepositoriesViewModel
 import com.ramcosta.composedestinations.annotation.Destination
 import com.ramcosta.composedestinations.annotation.RootGraph
 import com.ramcosta.composedestinations.generated.destinations.SearchScreenDestination
+import dev.mmrlx.compose.ui.PullToRefreshBox
+import dev.mmrlx.compose.ui.PullToRefreshDefaults.Indicator
 import dev.mmrlx.compose.ui.Text
 import dev.mmrlx.compose.ui.icon.Icon
 import dev.mmrlx.compose.ui.icon.IconButton
+import dev.mmrlx.compose.ui.rememberPullToRefreshState
 import dev.mmrlx.compose.ui.scaffold.LocalScaffoldScope
 import dev.mmrlx.compose.ui.scaffold.Scaffold
 import dev.mmrlx.compose.ui.toolbar.Toolbar
@@ -246,6 +246,8 @@ fun RepositoriesScreen() {
     }
 }
 
+private val URL_SCHEME_REGEX = Regex("^https?://", RegexOption.IGNORE_CASE)
+
 @Composable
 private fun AddDialog(
     onClose: () -> Unit,
@@ -254,13 +256,20 @@ private fun AddDialog(
     var domain by remember { mutableStateOf("") }
 
     val onDone: () -> Unit = {
-        onAdd("https://$domain/")
+        val normalizedUrl = domain.trim()
+            .replace(URL_SCHEME_REGEX, "")
+            .trimEnd('/')
+            .let { "https://$it/" }
+
+        onAdd(normalizedUrl)
         onClose()
     }
 
     TextFieldDialog(
         onDismissRequest = onClose,
-        title = { Text(text = stringResource(id = R.string.repo_add_dialog_title)) },
+        title = {
+            Text(text = stringResource(id = R.string.repo_add_dialog_title))
+        },
         confirmButton = {
             TextButton(
                 onClick = onDone,
@@ -270,9 +279,7 @@ private fun AddDialog(
             }
         },
         dismissButton = {
-            TextButton(
-                onClick = onClose,
-            ) {
+            TextButton(onClick = onClose) {
                 Text(text = stringResource(id = R.string.dialog_cancel))
             }
         },
@@ -282,17 +289,19 @@ private fun AddDialog(
             textStyle = MaterialTheme.typography.bodyLarge,
             value = domain,
             onValueChange = { domain = it },
-            prefix = { Text(text = "https://") },
+            prefix = {
+                if (!URL_SCHEME_REGEX.containsMatchIn(domain)) {
+                    Text(text = "https://")
+                }
+            },
             singleLine = false,
-            keyboardOptions =
-                KeyboardOptions(
-                    keyboardType = KeyboardType.Text,
-                    imeAction = ImeAction.Done,
-                ),
-            keyboardActions =
-                KeyboardActions {
-                    if (domain.isNotBlank()) onDone()
-                },
+            keyboardOptions = KeyboardOptions(
+                keyboardType = KeyboardType.Text,
+                imeAction = ImeAction.Done,
+            ),
+            keyboardActions = KeyboardActions {
+                if (domain.isNotBlank()) onDone()
+            },
             shape = RoundedCornerShape(15.dp),
         )
     }
