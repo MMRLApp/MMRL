@@ -6,11 +6,12 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
-    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="PackageVisibilityPolicy,QueryAllPackagesPermission" />
 
     <uses-permission android:name="${webuiPermissionId}.permission.WEBUI_X" />
@@ -77,9 +78,8 @@
 
             <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW" />
-
-                <category android:name="android.intent.category.DEFAULT" />
-                <category android:name="android.intent.category.BROWSABLE" />
+                <category android:name="android:intent.category.DEFAULT" />
+                <category android:name="android:intent.category.BROWSABLE" />
 
                 <data android:scheme="http" />
                 <data android:host="mmrl.dev" />
@@ -88,7 +88,6 @@
                 <data android:scheme="https" />
                 <data android:host="mmrl.dev" />
                 <data android:pathPrefix="/repository" />
-
             </intent-filter>
         </activity>
 
@@ -100,10 +99,8 @@
             android:taskAffinity="${applicationId}.INSTALL">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
-
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-
                 <data android:scheme="content" />
                 <data android:mimeType="application/zip" />
             </intent-filter>
@@ -115,8 +112,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
-
-                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android:intent.category.DEFAULT" />
             </intent-filter>
         </activity>
 
@@ -128,7 +124,6 @@
             android:taskAffinity="${applicationId}.ACTION">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
-
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>

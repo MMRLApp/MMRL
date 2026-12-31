@@ -10,6 +10,7 @@ import android.os.Environment
 import com.dergoogler.mmrl.datastore.BuildConfig
 import com.dergoogler.mmrl.ui.theme.Colors
 import com.dergoogler.mmrl.ui.theme.Colors.Companion.getColorScheme
+import dev.mmrlx.compose.ui.DraggableSnapshot
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.decodeFromByteArray
@@ -38,7 +39,6 @@ data class UserPreferences(
     @ProtoNumber(11) val confirmReboot: Boolean = true,
     @ProtoNumber(12) val terminalTextWrap: Boolean = false,
     @ProtoNumber(13) val datePattern: String = "d MMMM yyyy",
-    @Deprecated("Replaced by RepositoryService.isActive")
     @ProtoNumber(14) val autoUpdateRepos: Boolean = false,
     @ProtoNumber(15) val autoUpdateReposInterval: Long = 6,
     @Deprecated("Replaced by ModuleService.isActive")
@@ -77,6 +77,7 @@ data class UserPreferences(
     @ProtoNumber(44) val repositoryServiceEnabled: Boolean = false,
     @ProtoNumber(45) val moduleServiceEnabled: Boolean = false,
     @ProtoNumber(46) val providerServiceEnabled: Boolean = false,
+    @ProtoNumber(47) val bottomBarOrder: DraggableSnapshot = DraggableSnapshot(),
 ) {
     fun isDarkMode() =
         when (darkMode) {
@@ -114,6 +115,7 @@ data class UserPreferences(
             )
 
         @OptIn(ExperimentalSerializationApi::class)
-        fun decodeFrom(input: InputStream): UserPreferences = ProtoBuf.decodeFromByteArray(input.readBytes())
+        fun decodeFrom(input: InputStream): UserPreferences =
+            ProtoBuf.decodeFromByteArray(input.readBytes())
     }
 }
