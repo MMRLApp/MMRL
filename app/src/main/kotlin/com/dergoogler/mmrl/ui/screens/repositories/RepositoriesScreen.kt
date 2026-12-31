@@ -67,6 +67,7 @@ import dev.mmrlx.compose.ui.icon.IconButton
 import dev.mmrlx.compose.ui.rememberPullToRefreshState
 import dev.mmrlx.compose.ui.scaffold.LocalScaffoldScope
 import dev.mmrlx.compose.ui.scaffold.Scaffold
+import dev.mmrlx.compose.ui.theme.MMRLXTheme
 import dev.mmrlx.compose.ui.toolbar.Toolbar
 import dev.mmrlx.compose.ui.toolbar.ToolbarDefaults
 import dev.mmrlx.compose.ui.toolbar.ToolbarScrollBehavior
@@ -361,8 +362,8 @@ private fun FloatingButton(onClick: () -> Unit) {
                     bottom = paddingValues.calculateBottomPadding(),
                 ),
         onClick = onClick,
-        contentColor = MaterialTheme.colorScheme.onPrimary,
-        containerColor = MaterialTheme.colorScheme.primary,
+        contentColor = MMRLXTheme.colors.background,
+        containerColor = MMRLXTheme.colors.accent,
     ) {
         Icon(
             painter = painterResource(id = R.drawable.package_import),

@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -56,6 +55,7 @@ import dev.mmrlx.compose.ui.icon.IconButton
 import dev.mmrlx.compose.ui.rememberPullToRefreshState
 import dev.mmrlx.compose.ui.scaffold.LocalScaffoldScope
 import dev.mmrlx.compose.ui.scaffold.Scaffold
+import dev.mmrlx.compose.ui.theme.MMRLXTheme
 import dev.mmrlx.compose.ui.toolbar.ToolbarDefaults
 import dev.mmrlx.compose.ui.toolbar.ToolbarScrollBehavior
 
@@ -261,8 +261,8 @@ private fun FloatingButton() {
                 ),
         interactionSource = interactionSource,
         onClick = {},
-        contentColor = MaterialTheme.colorScheme.onPrimary,
-        containerColor = MaterialTheme.colorScheme.primary,
+        contentColor = MMRLXTheme.colors.background,
+        containerColor = MMRLXTheme.colors.accent,
     ) {
         Icon(
             painter = painterResource(id = R.drawable.package_import),
