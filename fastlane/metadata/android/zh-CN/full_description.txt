@@ -1,32 +1,32 @@
-MMRL 是一个用于管理自定义模组仓库的软件
+MMRL 是一款帮助你管理自己的模块仓库的 Android 应用。
 
 功能：
-- 管理你的模组仓库
+- 管理你的模块仓库
 - 支持多个仓库
 - 支持 Magisk 和 KernelSU
-- Jetpack Compose & Material Design 3
+- Jetpack Compose 和 Material Design 3
 
 https://github.com/DerGoogler/MMRL
 
-<i>Magisk 模组仓库加载器</i>（MMRL）允许你使用简单的界面加载自定义 Magisk 仓库。<a href="https://github.com/Magisk-Modules-Alt-Repo">Magisk 模组替代仓库</a> 拥有已自定义模组，自定义仓库也可以被增加。</p>
+<i>Magisk Module Repo Loader</i>（MMRL）提供了简洁的用户界面，让你能够加载自定义的 Magisk 模块仓库。应用已预先配置好 <a href="https://github.com/Magisk-Modules-Alt-Repo">Magisk Modules Alternative Repository</a>（Magisk 模块替代仓库），你也可以添加其他自定义仓库。
 
-<b>MMRL 支持那些 root 管理器？?</b></p>
+<b>MMRL 支持哪些 Root 管理器？</b>
 
-* Magisk
-* KernelSU
-* APatch
+- Magisk
+- KernelSU
+- APatch
 
-<b>MMRL 支持那些功能？</b>
+<b>MMRL 提供哪些功能？</b>
 
-* 用户友好界面
-* 可自定义的模组界面（ModConf）
-* 自定义所有路径（例如 "/data/adb/modules"，如果你的 root 使用其他路径）
-* ModConf 
-* 可查看已安装和可升级模组
-* 增加封面、截屏、验证、依赖项和更多（基于仓库）
-* 良好的搜索
-* 可以增加多至5个仓库
+- 用户友好的界面
+- 可配置的模块页面（ModConf）
+- 自定义所有路径（例如 "/data/adb/modules"；如果你的 Root 管理器使用了其他路径，也可以进行调整）
+- ModConf 实验场
+- 查看已安装和可更新的模块
+- 添加封面、截图、验证信息、依赖项等（基于仓库）
+- 搜索功能
+- 最多添加 5 个仓库
 
-这个仓库需要 root 权限运行！
+此应用需要 Root 权限，没有 Root 权限将无法运行！
 
-注意：你需要 MMRL-CLI 以下载其他模组
+注意：你需要使用 MMRL-CLI 来安装其他模块

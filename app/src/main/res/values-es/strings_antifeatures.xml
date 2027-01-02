@@ -22,8 +22,8 @@
     <string name="upstreamnonfree_desc">El código de origen no es enteramente gratuito.</string>
     <string name="obfuscation_name">Ofuscación</string>
     <string name="unaskedremoval_name">Remoción no solicitada</string>
-    <string name="llm_name">Large Language Model</string>
-    <string name="llm_desc">El módulo podría haber sido escrito parcial o completamente por una LLM</string>
+    <string name="llm_name">Uso de IA</string>
+    <string name="llm_desc">El módulo podría haber sido escrito parcial o completamente por una IA</string>
     <string name="nsfw_desc">Este módulo posee contenido que no debería ser publicitado o visible en todas partes.</string>
     <string name="unaskedremoval_desc">El módulo elimina aplicaciones, archivos u otros módulos sin consentimiento del usuario.</string>
     <string name="obfuscation_desc">El código fuente del módulo podría estar ofuscado, lo que dificulta entenderlo, auditarlo o modificarlo.</string>

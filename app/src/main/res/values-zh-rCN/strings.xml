@@ -74,7 +74,7 @@
     <string name="view_module_features_apks_sub">在模块内包含额外的APK。</string>
     <string name="view_module_features_webui_sub">带有WebUI模块管理界面 (用户需要在设置中手动设置允许 JavaScript API )。</string>
     <string name="view_module_features_postmount_sub">在OverlayFS挂载后执行脚本(仅限KernelSU和APatch)&gt;</string>
-    <string name="view_module_features_bootcompleted_sub">启动后执行脚本(KernelSU和APatch)&gt;</string>
+    <string name="view_module_features_bootcompleted_sub">启动完成后执行脚本</string>
     <string name="view_module_module_support">Module Support</string>
     <string name="view_module_provided_by">提供者</string>
     <string name="view_module_added_on">附加信息</string>
@@ -107,7 +107,7 @@
     <string name="settings_resources">资源</string>
     <string name="settings_resources_desc">文档, 支持的仓库及其他</string>
     <string name="settings_security">安全</string>
-    <string name="settings_security_desc">应用安全相关</string>
+    <string name="settings_security_desc">应用安全相关设置</string>
     <string name="settings_appearance">外观</string>
     <string name="settings_appearance_desc">调整成你想要的样子</string>
     <string name="settings_other">其他</string>
@@ -119,12 +119,12 @@
     <string name="settings_open_notification_settings">打开通知设置</string>
     <!-- Root Item -->
     <string name="settings_root_access">Root 权限：%s</string>
-    <string name="settings_root_provider">授权应用：%s</string>
-    <string name="settings_root_granted">已授权</string>
+    <string name="settings_root_provider">提供方：%s</string>
+    <string name="settings_root_granted">已授予</string>
     <string name="settings_root_not_available">不可用</string>
     <string name="settings_root_none">无</string>
     <!-- Non Root Item -->
-    <string name="settings_non_root_desc">功能受到限制</string>
+    <string name="settings_non_root_desc">功能受限</string>
     <!-- App -->
     <string name="settings_app_theme">应用主题</string>
     <string name="settings_app_theme_desc">更改主题配色和深色模式。</string>
@@ -149,7 +149,7 @@
     <string name="settings_repo_update_interval_desc">选择应用更新间隔</string>
     <string name="settings_check_app_updates">检查应用更新</string>
     <string name="settings_check_app_updates_desc">启动应用时检查更新</string>
-    <string name="settings_hide_fingerprint">在主页隐藏系统指纹</string>
+    <string name="settings_hide_fingerprint">在主页中隐藏构建指纹</string>
     <string name="settings_hide_fingerprint_desc">无论系统指纹是真的还是假的</string>
     <string name="settings_check_modules_update">检查模块更新</string>
     <string name="settings_check_modules_update_desc">启用对已安装的模块检查更新</string>
@@ -249,7 +249,7 @@
     <string name="open_source">项目地址</string>
     <string name="kernel">内核版本</string>
     <string name="manager_version">管理器版本</string>
-    <string name="fingerprint">系统指纹</string>
+    <string name="fingerprint">构建指纹</string>
     <string name="new_version_available">新版本 [italic]%s[/italic] 可用, 点击更新。</string>
     <string name="hidden">隐藏</string>
     <string name="pre_release">预发布版本</string>
@@ -283,7 +283,7 @@
     <string name="copy_logs">复制日志</string>
     <string name="selected">选中</string>
     <string name="working_mode_apatch_title">APatch</string>
-    <string name="settings_root_version">版本: %s</string>
+    <string name="settings_root_version">版本：%s</string>
     <string name="home_root_provider_version_name">Root 提供者版本名称</string>
     <string name="home_root_provider_se_linux_context">SELinux 上下文信息</string>
     <string name="working_mode_apatch_desc">APatch 可以修补 Android 内核和系统，是基于内核的 Root 新解决方案，兼容 Magisk 模块并允许将任何代码注入内核 (提供内核函数 inline-hook 和 syscall-table-hook）。APatch 派生和修改自 KernelSU。</string>
@@ -299,7 +299,7 @@
     <string name="install_screen_cancel_text">你确定要取消安装吗？</string>
     <string name="action_screen_cancel_title">取消 Action 执行？</string>
     <string name="action_screen_cancel_text">你确定要取消当前 Action 执行？</string>
-    <string name="home_storage_usage">占用空间</string>
+    <string name="home_storage_usage">存储空间占用</string>
     <string name="menu_pin_action">Action 优先</string>
     <string name="menu_pin_webui">WebUI 优先</string>
     <string name="learn_more">了解更多</string>
